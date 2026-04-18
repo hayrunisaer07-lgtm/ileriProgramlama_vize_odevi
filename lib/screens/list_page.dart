@@ -108,6 +108,7 @@ class _ListPageState extends State<ListPage> {
               Colors.black.withOpacity(0.8),
               // Eski versiyonlarda kullanılıyor, ama çalışıyor yinede
               // Şeffaflığı ayarlıyor 
+              
               BlendMode.darken,
               // Renk tonu olarak koyu yapıyoruz
             ),
